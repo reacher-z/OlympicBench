@@ -1,0 +1,33 @@
+name: Score or replay submission
+description: Submit leaderboard scores or replays for a policy written by a coding agent.
+labels: [submission]
+body:
+  - type: markdown
+    attributes:
+      value: The steps are in [CONTRIBUTING.md](https://github.com/reacher-z/OlympicBench/blob/main/CONTRIBUTING.md#submitting-a-score). Scores come from the Harbor verifier on all five eval seeds.
+  - type: input
+    id: model
+    attributes:
+      label: Model and reasoning setting
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: Agent harness
+    validations:
+      required: true
+  - type: textarea
+    id: events
+    attributes:
+      label: Events and points
+      description: One line per event with the points and the best mark.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Verifier output
+      description: Attach `metrics.json`, `reward.json` and `review.json` for each event, plus the policy files. Replays (`.olyr`) go in a pull request.
+    validations:
+      required: true

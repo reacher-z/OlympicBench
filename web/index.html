@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" data-theme-color="light" />
+    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" data-theme-color="dark" />
+    <title>Watch · OlympicBench</title>
+    <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("ob-theme");if(t==="light"||t==="dark"){d.setAttribute("data-theme",t);var c=t==="dark"?"#0d1117":"#ffffff";document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.setAttribute("content",c)});}}catch(e){}})();</script>
+    <meta name="description" content="The robot Olympics, replayed: a Unitree G1 humanoid competes in the 19 Olympic events of the OlympicBench coding-agent benchmark, shown from recorded MuJoCo physics as a night-final broadcast." />
+    <meta property="og:site_name" content="OlympicBench" />
+    <meta property="og:title" content="Watch · OlympicBench: the robot Olympics, replayed" />
+    <meta property="og:description" content="A Unitree G1 humanoid competes in the 19 Olympic events of the OlympicBench coding-agent benchmark. Every frame is recorded MuJoCo physics, called like a night final." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A Unitree G1 humanoid in the 100 m final under stadium floodlights, with broadcast graphics" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Watch · OlympicBench: the robot Olympics, replayed" />
+    <meta name="twitter:description" content="A Unitree G1 humanoid competes in the 19 Olympic events of the OlympicBench coding-agent benchmark, replayed from recorded MuJoCo physics." />
+    <meta name="twitter:image" content="og.jpg" />
+    <meta name="twitter:image:alt" content="A Unitree G1 humanoid in the 100 m final under stadium floodlights, with broadcast graphics" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Cstyle%3E.k%7Bfill:%23000%7D@media (prefers-color-scheme:dark)%7B.k%7Bfill:%23fff%7D%7D%3C/style%3E%3Ccircle r='16' fill='%23005EFF'/%3E%3Ccircle r='13' fill='%23FFDB00'/%3E%3Ccircle r='10' fill='%230FA911'/%3E%3Ccircle r='7' class='k'/%3E%3Ccircle r='4' fill='%23FF0000'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap"
+    />
+    <style>
+      :root { color-scheme: light dark; --ob-bg: #ffffff; --ob-head-h: 0px; }
+      :root[data-theme="light"] { color-scheme: light; --ob-bg: #ffffff; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --ob-bg: #0d1117; } }
+      :root[data-theme="dark"] { color-scheme: dark; --ob-bg: #0d1117; }
+      html, body { margin: 0; height: 100%; background: var(--ob-bg); overflow: hidden; }
+      #app { position: fixed; inset: 0; }
+      #stage, #overlay { position: absolute; top: var(--ob-head-h, 0px); right: 0; bottom: 0; left: 0; }
+      /* everything the renderer adds to #stage (mark tags, letterbox bars) stays under the graphics */
+      #stage { z-index: 0; background: #05080f; }
+      #app.is-landing #stage { background: var(--ob-bg); }
+      #overlay { z-index: 1; pointer-events: none; }
+      /* loading and fallback screens: the site's paper and ink, light or dark as on every page */
+      #boot, .oly-fb { --bp: #ffffff; --bp2: #f6f8fa; --bi: #1f2328; --bi2: #424a53; --bi3: #59636e; --br: #d1d9e0; --bb: #005eff; --bg: #0fa911; --bk: #000000; --brd: #ff0000; --bf: #005eff; --bo: #ffffff; color-scheme: light; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #boot, :root:not([data-theme="light"]) .oly-fb { --bp: #0d1117; --bp2: #161b22; --bi: #f0f6fc; --bi2: #c9d1d9; --bi3: #9198a1; --br: #30363d; --bb: #2e84ff; --bg: #22c52e; --bk: #f5f5f5; --brd: #ff3b30; --bf: #6ea8ff; --bo: #0d1117; color-scheme: dark; } }
+      :root[data-theme="dark"] #boot, :root[data-theme="dark"] .oly-fb { --bp: #0d1117; --bp2: #161b22; --bi: #f0f6fc; --bi2: #c9d1d9; --bi3: #9198a1; --br: #30363d; --bb: #2e84ff; --bg: #22c52e; --bk: #f5f5f5; --brd: #ff3b30; --bf: #6ea8ff; --bo: #0d1117; color-scheme: dark; }
+      #boot { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; background: var(--bp); color: var(--bi); font-family: 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif; transition: opacity 500ms ease, visibility 0s linear 520ms; }
+      #boot.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+      .boot-card { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+      .boot-brand { display: flex; align-items: center; gap: 12px; }
+      .boot-mark { width: 40px; height: 40px; }
+      .boot-mark circle { transform-origin: 0 0; animation: boot-ring 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+      .boot-mark circle:nth-child(2) { animation-delay: 80ms; } .boot-mark circle:nth-child(3) { animation-delay: 160ms; }
+      .boot-mark circle:nth-child(4) { animation-delay: 240ms; } .boot-mark circle:nth-child(5) { animation-delay: 320ms; }
+      .boot-wm { display: block; width: auto; height: 40px; }
+      .boot-wm--dark { display: none; }
+      :root[data-theme="dark"] .boot-wm--light { display: none; } :root[data-theme="dark"] .boot-wm--dark { display: block; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .boot-wm--light { display: none; } :root:not([data-theme="light"]) .boot-wm--dark { display: block; } }
+      .boot-bar { position: relative; width: 200px; height: 3px; border-radius: 2px; overflow: hidden; background: var(--br); }
+      .boot-bar::after { content: ''; position: absolute; top: 0; bottom: 0; width: 40%; border-radius: 2px; background: linear-gradient(90deg, var(--bb) 0 20%, #ffdb00 20% 40%, var(--bk) 40% 60%, var(--bg) 60% 80%, var(--brd) 80%); animation: boot-run 1.15s cubic-bezier(0.5, 0, 0.3, 1) infinite; }
+      .boot-note { font-size: 13px; color: var(--bi3); }
+      @keyframes boot-run { from { left: -40%; } to { left: 100%; } }
+      @keyframes boot-ring { from { transform: scale(0.2); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        #boot { transition: none; }
+        .boot-bar::after { animation: none; left: 30%; }
+        .boot-mark circle { animation: none; }
+      }
+      .oly-fb { position: absolute; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 24px 16px; overflow-y: auto; pointer-events: auto; background: var(--bp2); color: var(--bi); font: 16px/1.5 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .oly-fb-card { width: min(560px, 100%); margin: auto 0; }
+      .oly-fb-poster { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--br); border-bottom: 0; border-radius: 12px 12px 0 0; background: var(--bp2); }
+      .oly-fb-body { position: relative; box-sizing: border-box; padding: 26px 26px 24px; border: 1px solid var(--br); border-radius: 12px; background: var(--bp); }
+      .oly-fb-poster + .oly-fb-body { border-radius: 0 0 12px 12px; }
+      .oly-fb-body::before { content: ''; position: absolute; top: -1px; left: 26px; width: 120px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--bb) 0 20%, #ffdb00 20% 40%, var(--bk) 40% 60%, var(--bg) 60% 80%, var(--brd) 80%); }
+      .oly-fb-kicker { margin: 0 0 6px; font-size: 13px; font-weight: 550; color: var(--bi3); }
+      .oly-fb-title { margin: 0 0 10px; font: 500 30px/1.12 'EB Garamond', Garamond, 'Iowan Old Style', 'Times New Roman', serif; letter-spacing: -0.01em; }
+      .oly-fb-text { margin: 0 0 20px; color: var(--bi2); }
+      .oly-fb-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+      .oly-fb-btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border: 1px solid var(--br); border-radius: 9px; background: var(--bp); color: var(--bi); font: 600 15px/1 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif; text-decoration: none; cursor: pointer; }
+      .oly-fb-btn:hover { border-color: var(--bi3); }
+      .oly-fb-btn:focus-visible { outline: 2px solid var(--bf); outline-offset: 2px; }
+      .oly-fb-btn.is-primary { border-color: var(--bi); background: var(--bi); color: var(--bo); }
+      .oly-fb-details { margin-top: 18px; color: var(--bi3); font-size: 13px; }
+      .oly-fb-details code { display: block; margin-top: 8px; white-space: pre-wrap; word-break: break-word; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage"></div>
+      <div id="overlay"></div>
+    </div>
+    <div id="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <div class="boot-brand">
+          <svg class="boot-mark" viewBox="-16 -16 32 32" aria-hidden="true"><circle r="16" style="fill: var(--bb)"/><circle r="13" fill="#ffdb00"/><circle r="10" style="fill: var(--bg)"/><circle r="7" style="fill: var(--bk)"/><circle r="4" style="fill: var(--brd)"/></svg>
+          <img class="boot-wm boot-wm--light" src="brand/wordmark-light.svg" width="178" height="40" alt="OlympicBench" />
+          <img class="boot-wm boot-wm--dark" src="brand/wordmark-dark.svg" width="178" height="40" alt="" />
+        </div>
+        <div class="boot-bar"></div>
+        <div class="boot-note">Loading the stadium</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "olympicbench-broadcast",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OlympicBench broadcast replay: .olyr motion data rendered with three.js WebGPU",
+  "scripts": {
+    "dev": "vite --port 5301 --strictPort --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5301 --strictPort --host 127.0.0.1",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "simple-icons": "16.40.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/three": "0.187.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}

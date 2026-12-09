@@ -1,0 +1,96 @@
+# Harbor dataset manifest for the 19 OlympicBench events.
+#
+# Published to the Harbor registry as olympicbench/OlympicBench:
+#   https://hub.harborframework.com/orgs/olympicbench/datasets/OlympicBench
+#
+# Run every event:
+#   harbor run --dataset olympicbench/OlympicBench@v1 --agent <agent> --model <model>
+#
+# Each task is pinned by content digest. After changing an event, re-export the packages
+# (scripts/export_harbor.py) and refresh the digests with `harbor sync harbor_tasks/dataset.toml`.
+
+[dataset]
+name = "olympicbench/OlympicBench"
+version = "1.3.0"
+description = "OlympicBench: Can Agents Win Olympic Events? 19 Olympic events for a simulated Unitree G1 humanoid in MuJoCo. Coding agents write the controller; the score is calibrated against certified human world records."
+keywords = [ "mujoco", "unitree-g1", "humanoid", "robotics", "physics", "code-as-policy", "coding-agents", "olympics",]
+[[dataset.authors]]
+name = "OlympicBench Team"
+
+
+[[tasks]]
+name = "olympicbench/olympics-alpine-skiing"
+digest = "sha256:aa5ff0f596a7074a4d8fd4cf9ea66a2373ed1ffffd65158260fee66f4da17cb9"
+
+[[tasks]]
+name = "olympicbench/olympics-curling"
+digest = "sha256:2b812736699913d0093c56f6bf7161122a958035548738a91b1d17c1ef0a88dc"
+
+[[tasks]]
+name = "olympicbench/olympics-cycling"
+digest = "sha256:7c4fee112ae343586ffda1fdd9a3bff96432e085bd21a4b273f79ec97f1d2aa4"
+
+[[tasks]]
+name = "olympicbench/olympics-discus-throw"
+digest = "sha256:1753c4657e98ea1c6924225e2c9b64c80838ff14b714089c389285d740c63d9c"
+
+[[tasks]]
+name = "olympicbench/olympics-freestyle-skiing"
+digest = "sha256:d96ea041066d4918f9cff81215d651da8af17af34286f4b58e234b72c391ea8f"
+
+[[tasks]]
+name = "olympicbench/olympics-golf-drive"
+digest = "sha256:edadd65b4dd612b727060d64fe729b1f31dfbddd5c1ee8e2404bb7e3eb7fcd35"
+
+[[tasks]]
+name = "olympicbench/olympics-hammer-throw"
+digest = "sha256:5ef703fe3f1ed0e3b9fec2e3c2a356a56e55b0064515c542f0dacaefd239d45f"
+
+[[tasks]]
+name = "olympicbench/olympics-high-jump"
+digest = "sha256:1079aa80c0ce2f5006529b33bfdea9868c8cbe4079f7f75a2c8a92764606b307"
+
+[[tasks]]
+name = "olympicbench/olympics-hurdles-110m"
+digest = "sha256:b084e7b000e1f37534bb6bc0ff00b8601af828ff023135a52cbb12715601e7b7"
+
+[[tasks]]
+name = "olympicbench/olympics-javelin-throw"
+digest = "sha256:354daa82ae7875800efb1863c904fa1b72780e68b2013d6b49c8163225046c3c"
+
+[[tasks]]
+name = "olympicbench/olympics-long-jump"
+digest = "sha256:eb2f38b9aada716a7f702525df3edb0a5cd66b61baeb139d824acca4ba10cf56"
+
+[[tasks]]
+name = "olympicbench/olympics-pole-vault"
+digest = "sha256:a192206d10f29adfee49f0113bad5a33a8a8100ce73f4ecfc73d32f490d41b47"
+
+[[tasks]]
+name = "olympicbench/olympics-race-walk"
+digest = "sha256:5cc3bdd947f00338a6a55a156f3916db886e3e6f837c7e41b1b65e31fbbc0e24"
+
+[[tasks]]
+name = "olympicbench/olympics-shooting-pistol"
+digest = "sha256:b200c6ecdac5154bf365f77330e12c85d6bd4d94538a0a41b449495909689d48"
+
+[[tasks]]
+name = "olympicbench/olympics-shot-put"
+digest = "sha256:df87f3fdd01cdfdc60f68180d70231fd29cbc882bbec9ccc2677aa7b328cde01"
+
+[[tasks]]
+name = "olympicbench/olympics-ski-jumping"
+digest = "sha256:ac9486ae716f964dde1371a455420245f4f69f9fe164af28f1db8e14443122ec"
+
+[[tasks]]
+name = "olympicbench/olympics-sprint-100m"
+digest = "sha256:f3fe672d2b8d5afdd3b5f46cf4bf84569525ebd29a70ea34c76c7e1f1cbee72d"
+
+[[tasks]]
+name = "olympicbench/olympics-swimming"
+digest = "sha256:7d555936a2ee37b9a9b11d83d8036b69565ee57a4861ce18c1686ae324392990"
+
+[[tasks]]
+name = "olympicbench/olympics-triathlon"
+digest = "sha256:a9c533901749172d835168ab04bae58da7684db9fb3e589d8f0bd6e25501ba2c"
+

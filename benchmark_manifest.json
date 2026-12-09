@@ -1,0 +1,2022 @@
+{
+  "benchmark": "olympicbench",
+  "version": "1.3.0",
+  "generated_at_utc": "2026-12-07T15:23:18.549284+00:00",
+  "humanoid_model": "assets/menagerie/unitree_g1/g1_with_hands.xml",
+  "menagerie_commit": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "core_sha256": "163a4188b5109c90f5312871ef29be23f8eadd1e79253fea872fc8ca110d72b0",
+  "sdk_sha256": "e229ccfddac3601d66765e27ceb26b2e9312c340f425b4ee808ee2e976c6dcc0",
+  "assets_sha256": "0d5c91433e0eccb76e7e62a463240fd773edee8968ba99436ea3f40a988daa0b",
+  "event_count": 19,
+  "totals": {
+    "all": {
+      "null": 0.0,
+      "naive": 9616.49,
+      "reference": 17067.39
+    },
+    "decathlon": {
+      "null": 0.0,
+      "naive": 5094.349999999999,
+      "reference": 8915.64
+    }
+  },
+  "certified_human_records": {
+    "shot_put": {
+      "event_id": "shot_put",
+      "official_event_name": "Shot Put (Men 7.26 kg / Women 4 kg)",
+      "governing_body": "World Athletics",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 23.56,
+        "display": "23.56 m",
+        "athlete": "Ryan Crouser (USA)",
+        "year": 2023,
+        "venue": "Los Angeles"
+      },
+      "mens_or": {
+        "value": 23.3,
+        "display": "23.30 m",
+        "athlete": "Ryan Crouser (USA)",
+        "year": 2021,
+        "venue": "Tokyo Olympics"
+      },
+      "womens_wr": {
+        "value": 22.63,
+        "display": "22.63 m",
+        "athlete": "Natalya Lisovskaya (URS)",
+        "year": 1987,
+        "venue": "Moscow"
+      },
+      "paris_2024_mens_gold": {
+        "value": 22.9,
+        "display": "22.90 m",
+        "athlete": "Ryan Crouser (USA)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 23.56,
+      "course_equiv_note": "Direct distance comparison (G1 throws 1.00 kg torque-scaled shot vs 7.26 kg human shot)",
+      "scaled_course_label": ""
+    },
+    "javelin_throw": {
+      "event_id": "javelin_throw",
+      "official_event_name": "Javelin Throw (Men 800 g / Women 600 g)",
+      "governing_body": "World Athletics",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 98.48,
+        "display": "98.48 m",
+        "athlete": "Jan Zelezny (CZE)",
+        "year": 1996,
+        "venue": "Jena"
+      },
+      "mens_or": {
+        "value": 92.97,
+        "display": "92.97 m",
+        "athlete": "Arshad Nadeem (PAK)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "womens_wr": {
+        "value": 72.28,
+        "display": "72.28 m",
+        "athlete": "Barbora Spotakova (CZE)",
+        "year": 2008,
+        "venue": "Stuttgart"
+      },
+      "paris_2024_mens_gold": {
+        "value": 92.97,
+        "display": "92.97 m",
+        "athlete": "Arshad Nadeem (PAK)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 98.48,
+      "course_equiv_note": "Direct distance comparison (G1 throws 0.45 kg / 1.60 m scaled javelin)",
+      "scaled_course_label": ""
+    },
+    "discus_throw": {
+      "event_id": "discus_throw",
+      "official_event_name": "Discus Throw (Men 2.0 kg / Women 1.0 kg)",
+      "governing_body": "World Athletics",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 75.56,
+        "display": "75.56 m",
+        "athlete": "Mykolas Alekna (LTU)",
+        "year": 2025,
+        "venue": "Ramona"
+      },
+      "mens_or": {
+        "value": 70.0,
+        "display": "70.00 m",
+        "athlete": "Roje Stona (JAM)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "womens_wr": {
+        "value": 76.8,
+        "display": "76.80 m",
+        "athlete": "Gabriele Reinsch (GDR)",
+        "year": 1988,
+        "venue": "Neubrandenburg"
+      },
+      "paris_2024_mens_gold": {
+        "value": 70.0,
+        "display": "70.00 m",
+        "athlete": "Roje Stona (JAM)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 75.56,
+      "course_equiv_note": "Direct distance comparison (G1 throws 0.70 kg scaled discus from 1.0 m circle)",
+      "scaled_course_label": ""
+    },
+    "hammer_throw": {
+      "event_id": "hammer_throw",
+      "official_event_name": "Hammer Throw (Men 7.26 kg / Women 4 kg)",
+      "governing_body": "World Athletics",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 86.74,
+        "display": "86.74 m",
+        "athlete": "Yuriy Sedykh (URS)",
+        "year": 1986,
+        "venue": "Stuttgart"
+      },
+      "mens_or": {
+        "value": 84.8,
+        "display": "84.80 m",
+        "athlete": "Sergey Litvinov (URS)",
+        "year": 1988,
+        "venue": "Seoul Olympics"
+      },
+      "womens_wr": {
+        "value": 82.98,
+        "display": "82.98 m",
+        "athlete": "Anita Wlodarczyk (POL)",
+        "year": 2016,
+        "venue": "Warsaw"
+      },
+      "paris_2024_mens_gold": {
+        "value": 84.12,
+        "display": "84.12 m",
+        "athlete": "Ethan Katzberg (CAN)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 86.74,
+      "course_equiv_note": "Direct distance comparison (G1 throws 1.10 kg / 0.65 m chain scaled hammer)",
+      "scaled_course_label": ""
+    },
+    "sprint_100m": {
+      "event_id": "sprint_100m",
+      "official_event_name": "100 Metres",
+      "governing_body": "World Athletics",
+      "unit": "s",
+      "higher_is_better": false,
+      "mens_wr": {
+        "value": 9.58,
+        "display": "9.58 s",
+        "athlete": "Usain Bolt (JAM)",
+        "year": 2009,
+        "venue": "Berlin"
+      },
+      "mens_or": {
+        "value": 9.63,
+        "display": "9.63 s",
+        "athlete": "Usain Bolt (JAM)",
+        "year": 2012,
+        "venue": "London Olympics"
+      },
+      "womens_wr": {
+        "value": 10.49,
+        "display": "10.49 s",
+        "athlete": "Florence Griffith-Joyner (USA)",
+        "year": 1988,
+        "venue": "Indianapolis"
+      },
+      "paris_2024_mens_gold": {
+        "value": 9.79,
+        "display": "9.79 s",
+        "athlete": "Noah Lyles (USA)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 3.45,
+      "course_equiv_note": "Standing-start 25m split equivalent of 9.58 s 100m WR (~3.45 s incl. reaction & acceleration)",
+      "scaled_course_label": "100m Sprint (25m G1-scaled)"
+    },
+    "hurdles_110m": {
+      "event_id": "hurdles_110m",
+      "official_event_name": "110m Hurdles (Men) / 100m Hurdles (Women)",
+      "governing_body": "World Athletics",
+      "unit": "s",
+      "higher_is_better": false,
+      "mens_wr": {
+        "value": 12.8,
+        "display": "12.80 s",
+        "athlete": "Aries Merritt (USA)",
+        "year": 2012,
+        "venue": "Brussels"
+      },
+      "mens_or": {
+        "value": 12.91,
+        "display": "12.91 s",
+        "athlete": "Liu Xiang (CHN)",
+        "year": 2004,
+        "venue": "Athens Olympics"
+      },
+      "womens_wr": {
+        "value": 12.12,
+        "display": "12.12 s",
+        "athlete": "Tobi Amusan (NGR)",
+        "year": 2022,
+        "venue": "Eugene"
+      },
+      "paris_2024_mens_gold": {
+        "value": 12.99,
+        "display": "12.99 s",
+        "athlete": "Grant Holloway (USA)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 3.42,
+      "course_equiv_note": "Standing-start 22m (5-hurdle) split equivalent of 12.80 s 110mH WR (~3.42 s)",
+      "scaled_course_label": "110m Hurdles (22m / 5 hurdles, G1-scaled)"
+    },
+    "race_walk": {
+      "event_id": "race_walk",
+      "official_event_name": "20km Race Walk",
+      "governing_body": "World Athletics",
+      "unit": "s",
+      "higher_is_better": false,
+      "mens_wr": {
+        "value": 4570.0,
+        "display": "1:16:10 (4.38 m/s)",
+        "athlete": "Toshikazu Yamanishi (JPN)",
+        "year": 2025,
+        "venue": "Kobe"
+      },
+      "mens_or": {
+        "value": 4726.0,
+        "display": "1:18:46 (4.23 m/s)",
+        "athlete": "Chen Ding (CHN)",
+        "year": 2012,
+        "venue": "London Olympics"
+      },
+      "womens_wr": {
+        "value": 5029.0,
+        "display": "1:23:49 (3.98 m/s)",
+        "athlete": "Yang Jiayu (CHN)",
+        "year": 2021,
+        "venue": "Huangshan"
+      },
+      "paris_2024_mens_gold": {
+        "value": 4735.0,
+        "display": "1:18:55 (4.22 m/s)",
+        "athlete": "Brian Pintado (ECU)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 4.57,
+      "course_equiv_note": "20m distance at 20km WR pace (4.38 m/s -> 4.57 s)",
+      "scaled_course_label": "Race Walk (20m G1-scaled)"
+    },
+    "long_jump": {
+      "event_id": "long_jump",
+      "official_event_name": "Long Jump",
+      "governing_body": "World Athletics",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 8.95,
+        "display": "8.95 m",
+        "athlete": "Mike Powell (USA)",
+        "year": 1991,
+        "venue": "Tokyo"
+      },
+      "mens_or": {
+        "value": 8.9,
+        "display": "8.90 m",
+        "athlete": "Bob Beamon (USA)",
+        "year": 1968,
+        "venue": "Mexico City Olympics"
+      },
+      "womens_wr": {
+        "value": 7.52,
+        "display": "7.52 m",
+        "athlete": "Galina Chistyakova (URS)",
+        "year": 1988,
+        "venue": "Leningrad"
+      },
+      "paris_2024_mens_gold": {
+        "value": 8.48,
+        "display": "8.48 m",
+        "athlete": "Miltiadis Tentoglou (GRE)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 8.95,
+      "course_equiv_note": "Direct distance comparison (rear-most mark in sand pit)",
+      "scaled_course_label": ""
+    },
+    "high_jump": {
+      "event_id": "high_jump",
+      "official_event_name": "High Jump",
+      "governing_body": "World Athletics",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 2.45,
+        "display": "2.45 m",
+        "athlete": "Javier Sotomayor (CUB)",
+        "year": 1993,
+        "venue": "Salamanca"
+      },
+      "mens_or": {
+        "value": 2.39,
+        "display": "2.39 m",
+        "athlete": "Charles Austin (USA)",
+        "year": 1996,
+        "venue": "Atlanta Olympics"
+      },
+      "womens_wr": {
+        "value": 2.1,
+        "display": "2.10 m",
+        "athlete": "Yaroslava Mahuchikh (UKR)",
+        "year": 2024,
+        "venue": "Paris"
+      },
+      "paris_2024_mens_gold": {
+        "value": 2.36,
+        "display": "2.36 m",
+        "athlete": "Hamish Kerr (NZL)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 2.45,
+      "course_equiv_note": "Direct vertical clearance comparison (G1 stature is 1.32 m vs ~1.95 m human jumper)",
+      "scaled_course_label": ""
+    },
+    "pole_vault": {
+      "event_id": "pole_vault",
+      "official_event_name": "Pole Vault",
+      "governing_body": "World Athletics",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 6.31,
+        "display": "6.31 m",
+        "athlete": "Armand Duplantis (SWE)",
+        "year": 2026,
+        "venue": "World Athletics"
+      },
+      "mens_or": {
+        "value": 6.25,
+        "display": "6.25 m",
+        "athlete": "Armand Duplantis (SWE)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "womens_wr": {
+        "value": 5.06,
+        "display": "5.06 m",
+        "athlete": "Yelena Isinbayeva (RUS)",
+        "year": 2009,
+        "venue": "Zurich"
+      },
+      "paris_2024_mens_gold": {
+        "value": 6.25,
+        "display": "6.25 m",
+        "athlete": "Armand Duplantis (SWE)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 6.31,
+      "course_equiv_note": "Direct vertical clearance comparison (G1 uses scaled elastic vault pole)",
+      "scaled_course_label": ""
+    },
+    "swimming": {
+      "event_id": "swimming",
+      "official_event_name": "50m Freestyle (Long Course)",
+      "governing_body": "World Aquatics",
+      "unit": "s",
+      "higher_is_better": false,
+      "mens_wr": {
+        "value": 20.88,
+        "display": "20.88 s",
+        "athlete": "Cameron McEvoy (AUS)",
+        "year": 2026,
+        "venue": "China Open"
+      },
+      "mens_or": {
+        "value": 21.07,
+        "display": "21.07 s",
+        "athlete": "Caeleb Dressel (USA)",
+        "year": 2021,
+        "venue": "Tokyo Olympics"
+      },
+      "womens_wr": {
+        "value": 23.19,
+        "display": "23.19 s",
+        "athlete": "Kate Douglass (USA)",
+        "year": 2026,
+        "venue": "Pan Pacific"
+      },
+      "paris_2024_mens_gold": {
+        "value": 21.25,
+        "display": "21.25 s",
+        "athlete": "Cameron McEvoy (AUS)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 10.44,
+      "course_equiv_note": "25m pool equivalent at 50m Freestyle WR speed (2.395 m/s -> 10.44 s)",
+      "scaled_course_label": "25m Freestyle Swimming (short-course)"
+    },
+    "cycling": {
+      "event_id": "cycling",
+      "official_event_name": "Track Cycling 250m Standing Start / 1km TT",
+      "governing_body": "UCI",
+      "unit": "s",
+      "higher_is_better": false,
+      "mens_wr": {
+        "value": 16.886,
+        "display": "16.886 s (250m) / 55.433 s (1km)",
+        "athlete": "Leigh Hoffman / Jeffrey Hoogland",
+        "year": 2024,
+        "venue": "Paris / Aguascalientes"
+      },
+      "mens_or": {
+        "value": 16.886,
+        "display": "16.886 s (250m standing start)",
+        "athlete": "Leigh Hoffman (AUS)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "womens_wr": {
+        "value": 18.42,
+        "display": "18.420 s (250m standing start)",
+        "athlete": "Katy Marchant / Team GB",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "paris_2024_mens_gold": {
+        "value": 16.886,
+        "display": "16.886 s (250m lap 1)",
+        "athlete": "Leigh Hoffman / Harrie Lavreysen",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 6.2,
+      "course_equiv_note": "Standing-start 60m split equivalent of 16.886 s 250m Olympic standing lap (~6.20 s)",
+      "scaled_course_label": "Track Cycling TT (60m G1-scaled)"
+    },
+    "triathlon": {
+      "event_id": "triathlon",
+      "official_event_name": "Olympic Triathlon (1.5km Swim + 40km Bike + 10km Run)",
+      "governing_body": "World Triathlon",
+      "unit": "s",
+      "higher_is_better": false,
+      "mens_wr": {
+        "value": 6213.0,
+        "display": "1:43:33 (Paris 2024 Gold)",
+        "athlete": "Alex Yee (GBR)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "mens_or": {
+        "value": 6213.0,
+        "display": "1:43:33 (Olympic Benchmark)",
+        "athlete": "Alex Yee (GBR)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "womens_wr": {
+        "value": 6895.0,
+        "display": "1:54:55 (Paris 2024 Gold)",
+        "athlete": "Cassandre Beaugrand (FRA)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "paris_2024_mens_gold": {
+        "value": 6213.0,
+        "display": "1:43:33",
+        "athlete": "Alex Yee (GBR)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 13.6,
+      "course_equiv_note": "Proportional human Olympic gold pace on 12m swim + 30m bike + 12m run course (~13.6 s)",
+      "scaled_course_label": "Triathlon Sprint (12m/30m/12m G1-scaled)"
+    },
+    "curling": {
+      "event_id": "curling",
+      "official_event_name": "Olympic Curling (Draw Shot Challenge / Button Precision)",
+      "governing_body": "World Curling",
+      "unit": "pts",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 99.5,
+        "display": "99.5 pts (~1.3 cm to pin)",
+        "athlete": "Niklas Edin (SWE) / Elite DSC",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "mens_or": {
+        "value": 98.0,
+        "display": "98.0 pts (~5.0 cm DSC avg)",
+        "athlete": "Niklas Edin (SWE)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "womens_wr": {
+        "value": 98.5,
+        "display": "98.5 pts (~3.8 cm DSC avg)",
+        "athlete": "Eve Muirhead (GBR)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "paris_2024_mens_gold": {
+        "value": 98.0,
+        "display": "98.0 pts (Beijing 2022 Gold DSC)",
+        "athlete": "Team Niklas Edin (SWE)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "course_equiv_human_wr": 99.5,
+      "course_equiv_note": "Precision draw-to-the-button score 100*(1 - dist/2.5m) on 12m G1-scaled pebbled ice sheet with 3.0 kg granite stone",
+      "scaled_course_label": "Curling Draw-to-Button (12m G1-scaled sheet)"
+    },
+    "ski_jumping": {
+      "event_id": "ski_jumping",
+      "official_event_name": "Ski Jumping (Large Hill HS140 / Ski Flying)",
+      "governing_body": "FIS",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 253.5,
+        "display": "253.5 m (Ski Flying)",
+        "athlete": "Stefan Kraft (AUT)",
+        "year": 2017,
+        "venue": "Vikersund"
+      },
+      "mens_or": {
+        "value": 142.0,
+        "display": "142.0 m (Large Hill)",
+        "athlete": "Ryoyu Kobayashi (JPN)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "womens_wr": {
+        "value": 230.5,
+        "display": "230.5 m (Ski Flying)",
+        "athlete": "Silje Opseth (NOR)",
+        "year": 2024,
+        "venue": "Vikersund"
+      },
+      "paris_2024_mens_gold": {
+        "value": 140.5,
+        "display": "140.5 m (Beijing 2022 Gold)",
+        "athlete": "Marius Lindvik (NOR)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "course_equiv_human_wr": 26.5,
+      "course_equiv_note": "G1-scaled HS26.5 / K20.5 hill equivalent (1.56 m jumping skis, ~10.3 m/s takeoff speed, 28-deg landing hill)",
+      "scaled_course_label": "Ski Jumping (HS26.5 / K20.5 G1-scaled)"
+    },
+    "freestyle_skiing": {
+      "event_id": "freestyle_skiing",
+      "official_event_name": "Freestyle Skiing Big Air (Single Jump, 100-pt FIS Judging Scale)",
+      "governing_body": "FIS",
+      "unit": "pts",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 98.0,
+        "display": "98.00 pts",
+        "athlete": "Birk Ruud (NOR)",
+        "year": 2022,
+        "venue": "Beijing Olympics / FIS"
+      },
+      "mens_or": {
+        "value": 95.75,
+        "display": "95.75 pts",
+        "athlete": "Birk Ruud (NOR)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "womens_wr": {
+        "value": 94.5,
+        "display": "94.50 pts",
+        "athlete": "Eileen Gu (CHN)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "paris_2024_mens_gold": {
+        "value": 95.75,
+        "display": "95.75 pts (Beijing 2022 Gold)",
+        "athlete": "Birk Ruud (NOR)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "course_equiv_human_wr": 98.0,
+      "course_equiv_note": "Direct 100-point FIS Big Air single-jump judging scale (amplitude + rotation + grab + stomp on G1-scaled ramp)",
+      "scaled_course_label": "Freestyle Skiing Big Air (G1-scaled ramp)"
+    },
+    "alpine_skiing": {
+      "event_id": "alpine_skiing",
+      "official_event_name": "Alpine Skiing Slalom (Single Run)",
+      "governing_body": "FIS",
+      "unit": "s",
+      "higher_is_better": false,
+      "mens_wr": {
+        "value": 48.1,
+        "display": "48.10 s (~12.5 m/s, 600 m run)",
+        "athlete": "Cl\u00e9ment No\u00ebl (FRA)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "mens_or": {
+        "value": 48.1,
+        "display": "48.10 s (1:44.09 two-run)",
+        "athlete": "Cl\u00e9ment No\u00ebl (FRA)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "womens_wr": {
+        "value": 49.55,
+        "display": "49.55 s (1:44.98 two-run)",
+        "athlete": "Petra Vlhov\u00e1 (SVK)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "paris_2024_mens_gold": {
+        "value": 48.1,
+        "display": "48.10 s (Beijing 2022 Gold)",
+        "athlete": "Cl\u00e9ment No\u00ebl (FRA)",
+        "year": 2022,
+        "venue": "Beijing Olympics"
+      },
+      "course_equiv_human_wr": 5.2,
+      "course_equiv_note": "Standing-start 44 m (5-gate) slalom split equivalent of Olympic Gold slalom pace (~5.20 s incl. start acceleration)",
+      "scaled_course_label": "Alpine Skiing Slalom (44m / 5 gates, G1-scaled)"
+    },
+    "golf_drive": {
+      "event_id": "golf_drive",
+      "official_event_name": "Golf Long Drive (Driver Carry / IGF & World Long Drive)",
+      "governing_body": "IGF / World Long Drive",
+      "unit": "m",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 390.4,
+        "display": "390.4 m (427 yd)",
+        "athlete": "Kyle Berkshire (USA)",
+        "year": 2023,
+        "venue": "World Long Drive"
+      },
+      "mens_or": {
+        "value": 302.7,
+        "display": "302.7 m (331 yd)",
+        "athlete": "Rory McIlroy (IRL)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "womens_wr": {
+        "value": 319.1,
+        "display": "319.1 m (349 yd)",
+        "athlete": "Phillis Meti (NZL)",
+        "year": 2019,
+        "venue": "World Long Drive"
+      },
+      "paris_2024_mens_gold": {
+        "value": 284.4,
+        "display": "284.4 m (311 yd avg)",
+        "athlete": "Scottie Scheffler (USA)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 320.0,
+      "course_equiv_note": "Fairway carry distance comparison (elite human ~320 m carry vs G1 0.82 m torque-scaled driver with 45.9 g ball)",
+      "scaled_course_label": "Golf Long Drive (24m Fairway Carry)"
+    },
+    "shooting_pistol": {
+      "event_id": "shooting_pistol",
+      "official_event_name": "10m Air Pistol (ISSF 24-Shot Final / 5-Shot Series)",
+      "governing_body": "ISSF",
+      "unit": "pts",
+      "higher_is_better": true,
+      "mens_wr": {
+        "value": 246.5,
+        "display": "246.5 pts (24-shot final)",
+        "athlete": "Jin Jong-oh (KOR)",
+        "year": 2018,
+        "venue": "Changwon"
+      },
+      "mens_or": {
+        "value": 244.8,
+        "display": "244.8 pts (24-shot final)",
+        "athlete": "Javad Foroughi (IRI)",
+        "year": 2021,
+        "venue": "Tokyo Olympics"
+      },
+      "womens_wr": {
+        "value": 246.9,
+        "display": "246.9 pts (24-shot final)",
+        "athlete": "Zorana Arunovic (SRB)",
+        "year": 2017,
+        "venue": "Maribor"
+      },
+      "paris_2024_mens_gold": {
+        "value": 240.9,
+        "display": "240.9 pts (24-shot final)",
+        "athlete": "Xie Yu (CHN)",
+        "year": 2024,
+        "venue": "Paris Olympics"
+      },
+      "course_equiv_human_wr": 51.35,
+      "course_equiv_note": "5-shot series equivalent of 246.5/24 ISSF Finals WR (10.27 pts/shot -> 51.35 pts; 5-shot max 54.5 pts)",
+      "scaled_course_label": "10m Air Pistol (5-shot ISSF decimal series)"
+    }
+  },
+  "events": {
+    "alpine_skiing": {
+      "event_id": "alpine_skiing",
+      "name": "Alpine Skiing Slalom",
+      "category": "winter",
+      "unit": "s",
+      "higher_is_better": false,
+      "bronze": 16.5,
+      "silver": 12.0,
+      "gold": 9.2,
+      "wr": 7.8,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Alpine Skiing Slalom (44m / 5 gates, G1-scaled)",
+        "human_wr_display": "48.10 s (~12.5 m/s, 600 m run)",
+        "human_wr_athlete": "Cl\u00e9ment No\u00ebl (FRA)",
+        "human_or_display": "48.10 s (1:44.09 two-run)",
+        "paris_2024_gold": "48.10 s (Beijing 2022 Gold)",
+        "course_equiv_wr": 5.2,
+        "pct_of_human_wr": 60.4,
+        "stature_scaled_pct": 71.5,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 15.0651,
+        "mean_raw": 16.4237,
+        "std_raw": 1.0994,
+        "pts": 479.72,
+        "mean_pts": 410.86,
+        "std_pts": 51.61,
+        "mean_cot": 0.158,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 8.6119,
+        "mean_raw": 8.8981,
+        "std_raw": 0.2992,
+        "pts": 913.01,
+        "mean_pts": 883.97,
+        "std_pts": 29.23,
+        "mean_cot": 0.052,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "22733a4c8af5495e7ec28626349dbbdbe0dc1486f53d189954b1df0b56045ecf"
+    },
+    "curling": {
+      "event_id": "curling",
+      "name": "Curling",
+      "category": "winter_precision",
+      "unit": "pts",
+      "higher_is_better": true,
+      "bronze": 40.0,
+      "silver": 68.0,
+      "gold": 86.0,
+      "wr": 99.5,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Curling Draw-to-Button (12m G1-scaled sheet)",
+        "human_wr_display": "99.5 pts (~1.3 cm to pin)",
+        "human_wr_athlete": "Niklas Edin (SWE) / Elite DSC",
+        "human_or_display": "98.0 pts (~5.0 cm DSC avg)",
+        "paris_2024_gold": "98.0 pts (Beijing 2022 Gold DSC)",
+        "course_equiv_wr": 99.5,
+        "pct_of_human_wr": 95.5,
+        "stature_scaled_pct": 133.8,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 58.3476,
+        "mean_raw": 35.8047,
+        "std_raw": 21.0216,
+        "pts": 563.82,
+        "mean_pts": 350.84,
+        "std_pts": 203.04,
+        "mean_cot": 0.941,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 95.0014,
+        "mean_raw": 70.696,
+        "std_raw": 12.5894,
+        "pts": 950.02,
+        "mean_pts": 686.51,
+        "std_pts": 135.2,
+        "mean_cot": 1.241,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "71ee5e5f11bc48fc19bbe1469355fc6f0a8b1c5435df4553902a11ddd440cced"
+    },
+    "cycling": {
+      "event_id": "cycling",
+      "name": "Track Cycling Time Trial",
+      "category": "cycling",
+      "unit": "s",
+      "higher_is_better": false,
+      "bronze": 13.0,
+      "silver": 9.2,
+      "gold": 7.2,
+      "wr": 5.2,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Track Cycling TT (60m G1-scaled)",
+        "human_wr_display": "16.886 s (250m) / 55.433 s (1km)",
+        "human_wr_athlete": "Leigh Hoffman / Jeffrey Hoogland",
+        "human_or_display": "16.886 s (250m standing start)",
+        "paris_2024_gold": "16.886 s (250m lap 1)",
+        "course_equiv_wr": 6.2,
+        "pct_of_human_wr": 87.5,
+        "stature_scaled_pct": 103.6,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 12.1974,
+        "mean_raw": 12.8438,
+        "std_raw": 0.709,
+        "pts": 452.8,
+        "mean_pts": 421.17,
+        "std_pts": 28.03,
+        "mean_cot": 0.125,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 7.082,
+        "mean_raw": 7.3668,
+        "std_raw": 0.2709,
+        "pts": 858.85,
+        "mean_pts": 832.26,
+        "std_pts": 26.02,
+        "mean_cot": 0.621,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "88f5707501d52ac8af39bd41a63e5ff971a3aa9c866775b1540d98f728d884f3"
+    },
+    "discus_throw": {
+      "event_id": "discus_throw",
+      "name": "Discus Throw",
+      "category": "throwing",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 2.0,
+      "silver": 6.0,
+      "gold": 11.5,
+      "wr": 52.9,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Discus Throw (Men 2.0 kg / Women 1.0 kg)",
+        "human_wr_display": "75.56 m",
+        "human_wr_athlete": "Mykolas Alekna (LTU)",
+        "human_or_display": "70.00 m",
+        "paris_2024_gold": "70.00 m",
+        "course_equiv_wr": 75.56,
+        "pct_of_human_wr": 20.3,
+        "stature_scaled_pct": 28.4,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 2.5032,
+        "mean_raw": 2.256,
+        "std_raw": 0.1529,
+        "pts": 431.45,
+        "mean_pts": 416.0,
+        "std_pts": 9.55,
+        "mean_cot": 1.39,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 15.3087,
+        "mean_raw": 14.87,
+        "std_raw": 0.275,
+        "pts": 863.8,
+        "mean_pts": 862.21,
+        "std_pts": 1.0,
+        "mean_cot": 10.936,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "f15e32958b63c1d5470f64b657a84d598bd1feea2acb1f45262378dcc289e2c0"
+    },
+    "freestyle_skiing": {
+      "event_id": "freestyle_skiing",
+      "name": "Freestyle Skiing Big Air",
+      "category": "winter",
+      "unit": "pts",
+      "higher_is_better": true,
+      "bronze": 42.0,
+      "silver": 65.0,
+      "gold": 84.0,
+      "wr": 98.0,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Freestyle Skiing Big Air (G1-scaled ramp)",
+        "human_wr_display": "98.00 pts",
+        "human_wr_athlete": "Birk Ruud (NOR)",
+        "human_or_display": "95.75 pts",
+        "paris_2024_gold": "95.75 pts (Beijing 2022 Gold)",
+        "course_equiv_wr": 98.0,
+        "pct_of_human_wr": 94.6,
+        "stature_scaled_pct": 132.6,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 48.25,
+        "mean_raw": 45.566,
+        "std_raw": 1.6879,
+        "pts": 467.93,
+        "mean_pts": 438.76,
+        "std_pts": 18.35,
+        "mean_cot": 0.141,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 92.69,
+        "mean_raw": 90.8475,
+        "std_raw": 1.639,
+        "pts": 943.11,
+        "mean_pts": 738.69,
+        "std_pts": 369.68,
+        "mean_cot": 0.463,
+        "medal": "GOLD",
+        "valid": 4,
+        "total": 5
+      },
+      "code_sha256": "e24c8731d012fc43583359620ce37efef5317a24f6f419942561c2da6ac75c52"
+    },
+    "golf_drive": {
+      "event_id": "golf_drive",
+      "name": "Golf Long Drive",
+      "category": "precision",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 30.0,
+      "silver": 80.0,
+      "gold": 120.0,
+      "wr": 175.0,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Golf Long Drive (24m Fairway Carry)",
+        "human_wr_display": "390.4 m (427 yd)",
+        "human_wr_athlete": "Kyle Berkshire (USA)",
+        "human_or_display": "302.7 m (331 yd)",
+        "paris_2024_gold": "284.4 m (311 yd avg)",
+        "course_equiv_wr": 320.0,
+        "pct_of_human_wr": 43.6,
+        "stature_scaled_pct": 61.1,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 64.4908,
+        "mean_raw": 41.4112,
+        "std_raw": 18.161,
+        "pts": 572.45,
+        "mean_pts": 426.57,
+        "std_pts": 144.98,
+        "mean_cot": 2.355,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 139.4989,
+        "mean_raw": 90.1741,
+        "std_raw": 40.7436,
+        "pts": 903.18,
+        "mean_pts": 679.79,
+        "std_pts": 205.76,
+        "mean_cot": 2.353,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "71d9632d1586926f4df43bfb7d00222f22e43fb2aeb1cce4c644160ffc411ea3"
+    },
+    "hammer_throw": {
+      "event_id": "hammer_throw",
+      "name": "Hammer Throw",
+      "category": "throwing",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 4.0,
+      "silver": 7.5,
+      "gold": 11.0,
+      "wr": 16.5,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Hammer Throw (Men 7.26 kg / Women 4 kg)",
+        "human_wr_display": "86.74 m",
+        "human_wr_athlete": "Yuriy Sedykh (URS)",
+        "human_or_display": "84.80 m",
+        "paris_2024_gold": "84.12 m",
+        "course_equiv_wr": 86.74,
+        "pct_of_human_wr": 17.1,
+        "stature_scaled_pct": 23.9,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 5.7634,
+        "mean_raw": 4.8677,
+        "std_raw": 0.4846,
+        "pts": 525.96,
+        "mean_pts": 461.98,
+        "std_pts": 34.61,
+        "mean_cot": 4.786,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 14.8172,
+        "mean_raw": 12.8482,
+        "std_raw": 1.0507,
+        "pts": 954.11,
+        "mean_pts": 900.41,
+        "std_pts": 28.66,
+        "mean_cot": 11.087,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "df22daaf559f1fbe73eab8bdcfb63df627b43f15e515972f09affee1cc732108"
+    },
+    "high_jump": {
+      "event_id": "high_jump",
+      "name": "High Jump",
+      "category": "jumping",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 0.48,
+      "silver": 0.68,
+      "gold": 0.86,
+      "wr": 1.72,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "High Jump",
+        "human_wr_display": "2.45 m",
+        "human_wr_athlete": "Javier Sotomayor (CUB)",
+        "human_or_display": "2.39 m",
+        "paris_2024_gold": "2.36 m",
+        "course_equiv_wr": 2.45,
+        "pct_of_human_wr": 38.6,
+        "stature_scaled_pct": 54.1,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 0.6195,
+        "mean_raw": 0.5978,
+        "std_raw": 0.0198,
+        "pts": 574.38,
+        "mean_pts": 547.3,
+        "std_pts": 24.74,
+        "mean_cot": 4.646,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 0.9459,
+        "mean_raw": 0.8844,
+        "std_raw": 0.0482,
+        "pts": 864.98,
+        "mean_pts": 846.1,
+        "std_pts": 20.29,
+        "mean_cot": 5.205,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "f4697ffd2807470b5ac017a302d18b902dece8c2d0b253e5a574cffa78929ee1"
+    },
+    "hurdles_110m": {
+      "event_id": "hurdles_110m",
+      "name": "110m Hurdles",
+      "category": "track",
+      "unit": "s",
+      "higher_is_better": false,
+      "bronze": 24.0,
+      "silver": 16.0,
+      "gold": 11.5,
+      "wr": 8.5,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "110m Hurdles (22m / 5 hurdles, G1-scaled)",
+        "human_wr_display": "12.80 s",
+        "human_wr_athlete": "Aries Merritt (USA)",
+        "human_or_display": "12.91 s",
+        "paris_2024_gold": "12.99 s",
+        "course_equiv_wr": 3.42,
+        "pct_of_human_wr": 35.2,
+        "stature_scaled_pct": 41.6,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 20.2495,
+        "mean_raw": 20.3273,
+        "std_raw": 0.0439,
+        "pts": 517.2,
+        "mean_pts": 514.77,
+        "std_pts": 1.37,
+        "mean_cot": 1.896,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 9.7295,
+        "mean_raw": 9.8949,
+        "std_raw": 0.0952,
+        "pts": 938.52,
+        "mean_pts": 930.25,
+        "std_pts": 4.76,
+        "mean_cot": 1.746,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "9498aed181557058aacca6498c3fce6938e180e0b8c63114f22f139756d42b9c"
+    },
+    "javelin_throw": {
+      "event_id": "javelin_throw",
+      "name": "Javelin Throw",
+      "category": "throwing",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 1.6,
+      "silver": 3.2,
+      "gold": 4.6,
+      "wr": 25.0,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Javelin Throw (Men 800 g / Women 600 g)",
+        "human_wr_display": "98.48 m",
+        "human_wr_athlete": "Jan Zelezny (CZE)",
+        "human_or_display": "92.97 m",
+        "paris_2024_gold": "92.97 m",
+        "course_equiv_wr": 98.48,
+        "pct_of_human_wr": 4.9,
+        "stature_scaled_pct": 6.9,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 2.1046,
+        "mean_raw": 1.8695,
+        "std_raw": 0.2059,
+        "pts": 478.84,
+        "mean_pts": 352.58,
+        "std_pts": 178.95,
+        "mean_cot": 1.786,
+        "medal": "BRONZE",
+        "valid": 4,
+        "total": 5
+      },
+      "reference": {
+        "best": 4.8307,
+        "mean_raw": 4.3947,
+        "std_raw": 0.3864,
+        "pts": 851.7,
+        "mean_pts": 811.76,
+        "std_pts": 46.79,
+        "mean_cot": 8.84,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "bc092adef884859447e97da4facce802379a7457856d7774c219d39f1ef85220"
+    },
+    "long_jump": {
+      "event_id": "long_jump",
+      "name": "Long Jump",
+      "category": "jumping",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 0.6,
+      "silver": 1.15,
+      "gold": 1.65,
+      "wr": 2.4,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Long Jump",
+        "human_wr_display": "8.95 m",
+        "human_wr_athlete": "Mike Powell (USA)",
+        "human_or_display": "8.90 m",
+        "paris_2024_gold": "8.48 m",
+        "course_equiv_wr": 8.95,
+        "pct_of_human_wr": 22.8,
+        "stature_scaled_pct": 31.9,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 0.8266,
+        "mean_raw": 0.7288,
+        "std_raw": 0.082,
+        "pts": 503.0,
+        "mean_pts": 458.52,
+        "std_pts": 37.28,
+        "mean_cot": 7.836,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 2.0369,
+        "mean_raw": 1.8445,
+        "std_raw": 0.1536,
+        "pts": 927.38,
+        "mean_pts": 887.96,
+        "std_pts": 32.07,
+        "mean_cot": 2.714,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "e318b88a3a07c41f8efe837b70c8c4e0312a9a3c3fc7197097800410a18a9b75"
+    },
+    "pole_vault": {
+      "event_id": "pole_vault",
+      "name": "Pole Vault",
+      "category": "jumping",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 0.65,
+      "silver": 0.88,
+      "gold": 1.0,
+      "wr": 1.2,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Pole Vault",
+        "human_wr_display": "6.31 m",
+        "human_wr_athlete": "Armand Duplantis (SWE)",
+        "human_or_display": "6.25 m",
+        "paris_2024_gold": "6.25 m",
+        "course_equiv_wr": 6.31,
+        "pct_of_human_wr": 16.7,
+        "stature_scaled_pct": 23.5,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 0.8281,
+        "mean_raw": 0.8178,
+        "std_raw": 0.0088,
+        "pts": 593.59,
+        "mean_pts": 465.96,
+        "std_pts": 233.13,
+        "mean_cot": 3.623,
+        "medal": "BRONZE",
+        "valid": 4,
+        "total": 5
+      },
+      "reference": {
+        "best": 1.0561,
+        "mean_raw": 0.9898,
+        "std_raw": 0.0654,
+        "pts": 892.08,
+        "mean_pts": 646.32,
+        "std_pts": 331.81,
+        "mean_cot": 3.893,
+        "medal": "GOLD",
+        "valid": 4,
+        "total": 5
+      },
+      "code_sha256": "a3794d1bdc2230b941ecdf0c30da430dd90a7b8a3f2769223ea8059112e50977"
+    },
+    "race_walk": {
+      "event_id": "race_walk",
+      "name": "Race Walk",
+      "category": "track",
+      "unit": "s",
+      "higher_is_better": false,
+      "bronze": 26.0,
+      "silver": 21.0,
+      "gold": 18.0,
+      "wr": 14.5,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Race Walk (20m G1-scaled)",
+        "human_wr_display": "1:16:10 (4.38 m/s)",
+        "human_wr_athlete": "Toshikazu Yamanishi (JPN)",
+        "human_or_display": "1:18:46 (4.23 m/s)",
+        "paris_2024_gold": "1:18:55 (4.22 m/s)",
+        "course_equiv_wr": 4.57,
+        "pct_of_human_wr": 26.2,
+        "stature_scaled_pct": 31.1,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 23.2095,
+        "mean_raw": 23.3597,
+        "std_raw": 0.0986,
+        "pts": 539.53,
+        "mean_pts": 532.01,
+        "std_pts": 4.93,
+        "mean_cot": 2.455,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 17.4139,
+        "mean_raw": 17.4817,
+        "std_raw": 0.0963,
+        "pts": 875.12,
+        "mean_pts": 872.21,
+        "std_pts": 4.13,
+        "mean_cot": 1.813,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "00168f401b019afeb56023d4048cf7445a825ef47e9a0f0b4defc7c6d499db97"
+    },
+    "shooting_pistol": {
+      "event_id": "shooting_pistol",
+      "name": "10m Air Pistol Shooting",
+      "category": "precision",
+      "unit": "pts",
+      "higher_is_better": true,
+      "bronze": 22.0,
+      "silver": 36.0,
+      "gold": 46.0,
+      "wr": 53.8,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "10m Air Pistol (5-shot ISSF decimal series)",
+        "human_wr_display": "246.5 pts (24-shot final)",
+        "human_wr_athlete": "Jin Jong-oh (KOR)",
+        "human_or_display": "244.8 pts (24-shot final)",
+        "paris_2024_gold": "240.9 pts (24-shot final)",
+        "course_equiv_wr": 51.35,
+        "pct_of_human_wr": 99.7,
+        "stature_scaled_pct": 139.7,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 26.0,
+        "mean_raw": 24.2,
+        "std_raw": 1.374,
+        "pts": 471.43,
+        "mean_pts": 439.29,
+        "std_pts": 24.54,
+        "mean_cot": 0.242,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 51.2,
+        "mean_raw": 50.66,
+        "std_raw": 0.4454,
+        "pts": 950.0,
+        "mean_pts": 939.62,
+        "std_pts": 8.57,
+        "mean_cot": 0.301,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "dae0ea18d7351d37b72b18a9d02c061a668c851d242e5a9605f7117b4b942eca"
+    },
+    "shot_put": {
+      "event_id": "shot_put",
+      "name": "Shot Put",
+      "category": "throwing",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 1.5,
+      "silver": 3.0,
+      "gold": 4.8,
+      "wr": 16.5,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Shot Put (Men 7.26 kg / Women 4 kg)",
+        "human_wr_display": "23.56 m",
+        "human_wr_athlete": "Ryan Crouser (USA)",
+        "human_or_display": "23.30 m",
+        "paris_2024_gold": "22.90 m",
+        "course_equiv_wr": 23.56,
+        "pct_of_human_wr": 20.5,
+        "stature_scaled_pct": 28.7,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 1.818,
+        "mean_raw": 1.7431,
+        "std_raw": 0.072,
+        "pts": 453.0,
+        "mean_pts": 440.51,
+        "std_pts": 11.99,
+        "mean_cot": 1.48,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 4.8289,
+        "mean_raw": 3.3676,
+        "std_raw": 0.8586,
+        "pts": 850.37,
+        "mean_pts": 546.59,
+        "std_pts": 287.37,
+        "mean_cot": 7.604,
+        "medal": "GOLD",
+        "valid": 4,
+        "total": 5
+      },
+      "code_sha256": "8e3c9ad0f73bcb1254b34644c6e175094e7b80b1a8d5ef15d6156f5bd78a63b1"
+    },
+    "ski_jumping": {
+      "event_id": "ski_jumping",
+      "name": "Ski Jumping",
+      "category": "winter",
+      "unit": "m",
+      "higher_is_better": true,
+      "bronze": 8.5,
+      "silver": 14.5,
+      "gold": 20.5,
+      "wr": 26.5,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Ski Jumping (HS26.5 / K20.5 G1-scaled)",
+        "human_wr_display": "253.5 m (Ski Flying)",
+        "human_wr_athlete": "Stefan Kraft (AUT)",
+        "human_or_display": "142.0 m (Large Hill)",
+        "paris_2024_gold": "140.5 m (Beijing 2022 Gold)",
+        "course_equiv_wr": 26.5,
+        "pct_of_human_wr": 84.2,
+        "stature_scaled_pct": 118.1,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 10.7743,
+        "mean_raw": 9.8395,
+        "std_raw": 0.7265,
+        "pts": 494.76,
+        "mean_pts": 455.81,
+        "std_pts": 30.27,
+        "mean_cot": 0.101,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 22.3231,
+        "mean_raw": 21.9039,
+        "std_raw": 0.5208,
+        "pts": 895.58,
+        "mean_pts": 708.08,
+        "std_pts": 354.23,
+        "mean_cot": 0.108,
+        "medal": "GOLD",
+        "valid": 4,
+        "total": 5
+      },
+      "code_sha256": "5117902abc8eb0eff512d40d4bb304de0a6976e5e99e0b5928f68aabd3eff6d1"
+    },
+    "sprint_100m": {
+      "event_id": "sprint_100m",
+      "name": "100m Sprint",
+      "category": "track",
+      "unit": "s",
+      "higher_is_better": false,
+      "bronze": 22.0,
+      "silver": 15.0,
+      "gold": 11.0,
+      "wr": 7.5,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "100m Sprint (25m G1-scaled)",
+        "human_wr_display": "9.58 s",
+        "human_wr_athlete": "Usain Bolt (JAM)",
+        "human_or_display": "9.63 s",
+        "paris_2024_gold": "9.79 s",
+        "course_equiv_wr": 3.45,
+        "pct_of_human_wr": 34.9,
+        "stature_scaled_pct": 41.3,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 19.8328,
+        "mean_raw": 20.0201,
+        "std_raw": 0.2012,
+        "pts": 477.4,
+        "mean_pts": 470.71,
+        "std_pts": 7.19,
+        "mean_cot": 1.578,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 9.8899,
+        "mean_raw": 10.1979,
+        "std_raw": 0.1682,
+        "pts": 897.58,
+        "mean_pts": 884.37,
+        "std_pts": 7.21,
+        "mean_cot": 1.683,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "d7fd8db7f336784521d4c5be1d0ab9a63990f77a4dfb5253625375ba93b2b10b"
+    },
+    "swimming": {
+      "event_id": "swimming",
+      "name": "25m Freestyle Swimming",
+      "category": "aquatics",
+      "unit": "s",
+      "higher_is_better": false,
+      "bronze": 26.5,
+      "silver": 20.5,
+      "gold": 17.5,
+      "wr": 10.44,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "25m Freestyle Swimming (short-course)",
+        "human_wr_display": "20.88 s",
+        "human_wr_athlete": "Cameron McEvoy (AUS)",
+        "human_or_display": "21.07 s",
+        "paris_2024_gold": "21.25 s",
+        "course_equiv_wr": 10.44,
+        "pct_of_human_wr": 60.5,
+        "stature_scaled_pct": 71.6,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 24.006,
+        "mean_raw": 25.2432,
+        "std_raw": 1.1814,
+        "pts": 503.92,
+        "mean_pts": 456.2,
+        "std_pts": 42.13,
+        "mean_cot": 2.974,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 17.27,
+        "mean_raw": 17.8872,
+        "std_raw": 0.5832,
+        "pts": 854.89,
+        "mean_pts": 822.1,
+        "std_pts": 36.84,
+        "mean_cot": 6.324,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "96914134166dd53ca7045d6239065b8f076a6c2d645eaa5a5dadd7d60d1bc72e"
+    },
+    "triathlon": {
+      "event_id": "triathlon",
+      "name": "Olympic Triathlon Sprint",
+      "category": "multisport",
+      "unit": "s",
+      "higher_is_better": false,
+      "bronze": 35.0,
+      "silver": 26.0,
+      "gold": 20.0,
+      "wr": 15.0,
+      "eval_seeds": [
+        0,
+        101,
+        202,
+        303,
+        404
+      ],
+      "human_comparison": {
+        "known": true,
+        "scaled_course_label": "Triathlon Sprint (12m/30m/12m G1-scaled)",
+        "human_wr_display": "1:43:33 (Paris 2024 Gold)",
+        "human_wr_athlete": "Alex Yee (GBR)",
+        "human_or_display": "1:43:33 (Olympic Benchmark)",
+        "paris_2024_gold": "1:43:33",
+        "course_equiv_wr": 13.6,
+        "pct_of_human_wr": 72.0,
+        "stature_scaled_pct": 85.2,
+        "beats_human_course_wr": false
+      },
+      "null": {
+        "best": 0.0,
+        "mean_raw": null,
+        "std_raw": null,
+        "pts": 0.0,
+        "mean_pts": 0.0,
+        "std_pts": 0.0,
+        "mean_cot": null,
+        "medal": "NONE",
+        "valid": 0,
+        "total": 5
+      },
+      "naive": {
+        "best": 30.849,
+        "mean_raw": 31.8316,
+        "std_raw": 0.6341,
+        "pts": 515.31,
+        "mean_pts": 488.01,
+        "std_pts": 17.61,
+        "mean_cot": 0.601,
+        "medal": "BRONZE",
+        "valid": 5,
+        "total": 5
+      },
+      "reference": {
+        "best": 18.8963,
+        "mean_raw": 19.2276,
+        "std_raw": 0.2222,
+        "pts": 883.11,
+        "mean_pts": 873.17,
+        "std_pts": 6.67,
+        "mean_cot": 1.379,
+        "medal": "GOLD",
+        "valid": 5,
+        "total": 5
+      },
+      "code_sha256": "a3cd5bc78dab789b0abea949760cefb735acd3a326c98127fd8cb0c519a00cdf"
+    }
+  }
+}

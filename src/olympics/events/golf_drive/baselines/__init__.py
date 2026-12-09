@@ -1,0 +1,1 @@
+"""Golf Long Drive baselines."""

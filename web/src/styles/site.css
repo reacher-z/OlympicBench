@@ -1,0 +1,302 @@
+/* The olympicbench.com design system, for the page chrome around the broadcast: the front page,
+   the site header and the loading screen. Values mirror the site's tokens.css; the broadcast
+   graphics keep their own package (tokens.css). Light is the base. Dark applies when the system
+   asks for it and nothing is stored, or when <html data-theme="dark"> is set; the choice lives in
+   localStorage "ob-theme", shared with the rest of the site. */
+
+/* Self-hosted fonts (SIL OFL 1.1, licences next to the files), latin subset, variable weight. */
+@font-face {
+  font-family: 'EB Garamond';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('./fonts/eb-garamond-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'EB Garamond';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('./fonts/eb-garamond-latin-wght-italic.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 900;
+  src: url('./fonts/schibsted-grotesk-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Martian Mono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  src: url('./fonts/martian-mono-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Canonical olympicbench.com tokens (1:1 parity with site tokens.css) */
+  --paper: #ffffff;
+  --paper-2: #f6f8fa;
+  --paper-3: #eaeef2;
+  --rule: #d1d9e0;
+  --rule-2: #e4e9ee;
+  --rule-strong: #afb8c1;
+  --ink: #1f2328;
+  --ink-2: #424a53;
+  --ink-3: #59636e;
+  --on-ink: #ffffff;
+  --ring-blue: #005eff;
+  --ring-yellow: #ffdb00;
+  --ring-black: #000000;
+  --ring-green: #0fa911;
+  --ring-red: #ff0000;
+  --ring-blue-ink: #0050d8;
+  --ring-yellow-ink: #7a6100;
+  --ring-green-ink: #0b7a10;
+  --ring-red-ink: #c80000;
+  --yellow-edge: rgba(31, 35, 40, 0.28);
+  --focus: #005eff;
+  --link: var(--ring-blue-ink);
+  --shadow: 0 1px 2px rgba(31, 35, 40, 0.06), 0 10px 30px rgba(31, 35, 40, 0.08);
+  --shadow-lg: 0 2px 4px rgba(31, 35, 40, 0.05), 0 24px 60px rgba(31, 35, 40, 0.13);
+  --font-serif: 'EB Garamond', Garamond, 'Iowan Old Style', 'Times New Roman', serif;
+  --font-sans: 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'Martian Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur: 160ms;
+  --container: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --header-h: 56px;
+  --rings: linear-gradient(90deg,
+    var(--ring-blue) 0 18%, transparent 18% 20.5%,
+    var(--ring-yellow) 20.5% 38.5%, transparent 38.5% 41%,
+    var(--ring-black) 41% 59%, transparent 59% 61.5%,
+    var(--ring-green) 61.5% 79.5%, transparent 79.5% 82%,
+    var(--ring-red) 82% 100%);
+
+  /* Viewer-scoped aliases */
+  --s-paper: var(--paper);
+  --s-paper-2: var(--paper-2);
+  --s-paper-3: var(--paper-3);
+  --s-rule: var(--rule);
+  --s-rule-2: var(--rule-2);
+  --s-rule-strong: var(--rule-strong);
+  --s-ink: var(--ink);
+  --s-ink-2: var(--ink-2);
+  --s-ink-3: var(--ink-3);
+  --s-on-ink: var(--on-ink);
+  /* the page colour as r, g, b: the scrim fades the stadium into it */
+  --s-fade: 255, 255, 255;
+
+  --s-ring-blue: var(--ring-blue);
+  --s-ring-yellow: var(--ring-yellow);
+  --s-ring-black: var(--ring-black);
+  --s-ring-green: var(--ring-green);
+  --s-ring-red: var(--ring-red);
+  --s-ring-blue-ink: var(--ring-blue-ink);
+  --s-ring-yellow-ink: var(--ring-yellow-ink);
+  --s-yellow-edge: var(--yellow-edge);
+  --s-focus: var(--focus);
+  --s-link: var(--link);
+
+  --s-shadow: var(--shadow);
+  --s-shadow-lg: var(--shadow-lg);
+
+  --s-serif: var(--font-serif);
+  --s-sans: var(--font-sans);
+  --s-mono: var(--font-mono);
+  --s-ease: var(--ease);
+  --s-dur: var(--dur);
+  --s-container: var(--container);
+  --s-gutter: var(--gutter);
+  --s-header-h: var(--header-h);
+  --s-scheme: light;
+  --s-rings: var(--rings);
+}
+
+:root[data-theme='light'] { color-scheme: light; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --paper: #0d1117; --paper-2: #161b22; --paper-3: #21262d;
+    --rule: #30363d; --rule-2: #21262d; --rule-strong: #484f58;
+    --ink: #f0f6fc; --ink-2: #c9d1d9; --ink-3: #9198a1; --on-ink: #0d1117;
+    --s-fade: 13, 17, 23;
+    --ring-blue: #2e84ff; --ring-black: #f5f5f5; --ring-green: #22c52e; --ring-red: #ff3b30;
+    --ring-blue-ink: #6ea8ff; --ring-yellow-ink: #ffdb00; --ring-green-ink: #3fb950; --ring-red-ink: #ff7b72;
+    --yellow-edge: rgba(255, 219, 0, 0);
+    --focus: #6ea8ff;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 60px rgba(0, 0, 0, 0.55);
+    --s-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #0d1117; --paper-2: #161b22; --paper-3: #21262d;
+  --rule: #30363d; --rule-2: #21262d; --rule-strong: #484f58;
+  --ink: #f0f6fc; --ink-2: #c9d1d9; --ink-3: #9198a1; --on-ink: #0d1117;
+  --s-fade: 13, 17, 23;
+  --ring-blue: #2e84ff; --ring-black: #f5f5f5; --ring-green: #22c52e; --ring-red: #ff3b30;
+  --ring-blue-ink: #6ea8ff; --ring-yellow-ink: #ffdb00; --ring-green-ink: #3fb950; --ring-red-ink: #ff7b72;
+  --yellow-edge: rgba(255, 219, 0, 0);
+  --focus: #6ea8ff;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 60px rgba(0, 0, 0, 0.55);
+  --s-scheme: dark;
+}
+
+/* Persistent site header shell layout: reserves top 57px cleanly so the 3D stage and top HUD
+   never overlap the header; collapses cleanly in fullscreen, #ui=0, or landscape phone playback. */
+#app.has-site-header { --ob-head-h: calc(var(--s-header-h) + 1px); }
+#app.is-chrome-hidden,
+#app.is-fullscreen { --ob-head-h: 0px; }
+#app.is-chrome-hidden > .st-head,
+#app.is-fullscreen > .st-head { display: none; }
+#app > .st-head {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 12;
+  pointer-events: auto;
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  #app.has-site-header:not(.is-landing) { --ob-head-h: 0px; }
+  #app.has-site-header:not(.is-landing) > .st-head { display: none; }
+}
+
+/* ---------- site header (same markup and metrics as the Astro pages) ---------- */
+.st-head {
+  position: relative;
+  z-index: 2;
+  color-scheme: var(--s-scheme);
+  background: var(--s-paper);
+  border-bottom: 1px solid var(--s-rule);
+  font-family: var(--s-sans);
+}
+.st-head *, .st-head *::before, .st-head *::after { box-sizing: border-box; }
+.st-head__inner {
+  position: relative;
+  width: min(100% - 2 * var(--s-gutter), var(--s-container));
+  height: var(--s-header-h);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.st-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex: none;
+  padding: 4px 2px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.st-brand:focus-visible, .st-nav__link:focus-visible, .st-icon-btn:focus-visible { outline: 2px solid var(--s-focus); outline-offset: 2px; }
+.st-ringmark { display: block; flex: none; width: 24px; height: 24px; }
+.st-wordmark { display: inline-flex; line-height: 0; }
+.st-wordmark img { display: block; width: auto; height: 26px; max-width: none; }
+.st-wordmark__dark { display: none !important; }
+:root[data-theme='dark'] .st-wordmark__light { display: none !important; }
+:root[data-theme='dark'] .st-wordmark__dark { display: block !important; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .st-wordmark__light { display: none !important; }
+  :root:not([data-theme='light']) .st-wordmark__dark { display: block !important; }
+}
+
+.st-nav__list { display: flex; align-items: center; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.st-nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: var(--s-ink-2);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--s-dur) var(--s-ease), background-color var(--s-dur) var(--s-ease);
+}
+.st-nav__link:hover { color: var(--s-ink); background: var(--s-paper-2); }
+.st-nav__link[aria-current='page'] { color: var(--s-ink); font-weight: 600; }
+.st-nav__link[aria-current='page']::after {
+  content: '';
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: calc((var(--s-header-h) - 31px) / -2 - 1px);
+  height: 2px;
+  background: var(--s-ink);
+}
+
+.st-tools { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.st-icon-btn {
+  appearance: none;
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  color: var(--s-ink-2);
+  background: transparent;
+  border: 1px solid var(--s-rule);
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color var(--s-dur) var(--s-ease), border-color var(--s-dur) var(--s-ease), background-color var(--s-dur) var(--s-ease);
+}
+.st-icon-btn:hover { color: var(--s-ink); border-color: var(--s-ink-3); background: var(--s-paper-2); }
+.st-icon-btn svg { width: 18px; height: 18px; }
+/* the toggle shows the theme you would switch to */
+.st-sun { display: none; }
+:root[data-theme='dark'] .st-sun { display: block; }
+:root[data-theme='dark'] .st-moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .st-sun { display: block; }
+  :root:not([data-theme='light']) .st-moon { display: none; }
+}
+.st-menu { display: none; }
+.st-menu .st-close { display: none; }
+.st-menu[aria-expanded='true'] .st-open { display: none; }
+.st-menu[aria-expanded='true'] .st-close { display: block; }
+
+@media (width < 64em) {
+  .st-head__inner { gap: 8px; }
+  .st-tools { gap: 6px; }
+  .st-menu { display: inline-grid; }
+  .st-nav {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    display: none;
+    min-width: 220px;
+    max-height: calc(100dvh - var(--s-header-h) - 16px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 8px;
+    background: var(--s-paper);
+    border: 1px solid var(--s-rule);
+    border-radius: 12px;
+    box-shadow: var(--s-shadow-lg);
+  }
+  .st-head[data-open] .st-nav { display: block; }
+  .st-nav__list { flex-direction: column; align-items: stretch; gap: 0; }
+  .st-nav__link { display: flex; padding: 10px 12px; font-size: 1rem; }
+  .st-nav__link[aria-current='page'] { background: var(--s-paper-2); }
+  .st-nav__link[aria-current='page']::after { display: none; }
+}
+@media (max-width: 380px) {
+  .st-wordmark img { height: 22px; }
+  .st-ringmark { width: 21px; height: 21px; }
+}

@@ -1,0 +1,35 @@
+/* OlympicBench broadcast design tokens (graphics package + page shell). */
+:root {
+  color-scheme: light dark;
+  --ob-ink: #05080f;
+  --ob-ink-2: #0b111d;
+  --ob-text: #f5f7fc;
+  --ob-dim: #a6b1c6;
+  --ob-faint: #6d7891;
+  --ob-line: rgba(255, 255, 255, 0.12);
+  --ob-line-2: rgba(255, 255, 255, 0.07);
+
+  --ob-gold: #f3c24f;
+  --ob-gold-hi: #ffe39c;
+  --ob-gold-deep: #b98226;
+  --ob-silver: #d9dfe9;
+  --ob-bronze: #d6905c;
+  --ob-red: #ff4a4a;
+  --ob-red-deep: #b5141d;
+  --ob-amber: #ffb21f;
+
+  --ob-glass: linear-gradient(180deg, rgba(24, 31, 49, 0.88) 0%, rgba(10, 14, 25, 0.9) 100%);
+  --ob-glass-2: linear-gradient(180deg, rgba(15, 20, 34, 0.94) 0%, rgba(6, 9, 17, 0.95) 100%);
+  --ob-gold-grad: linear-gradient(135deg, #ffe7a6 0%, #f4c44f 42%, #d0952a 100%);
+  --ob-gold-bar: linear-gradient(90deg, #ffe08a 0%, #f2bd45 55%, #d99a2c 100%);
+
+  --ob-display: 'Barlow Condensed', 'Roboto Condensed', 'Arial Narrow', 'Helvetica Neue', sans-serif;
+  --ob-sans: 'Barlow Semi Condensed', 'Barlow', 'Segoe UI', 'Helvetica Neue', system-ui, sans-serif;
+
+  --ob-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ob-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ob-ease-in: cubic-bezier(0.55, 0, 0.75, 0.2);
+
+  /* height of the visible control dock; graphics near the bottom sit above it */
+  --ob-dock: 0px;
+}

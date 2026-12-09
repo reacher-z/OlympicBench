@@ -1,0 +1,80 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "olympicbench"
+version = "1.3.0"
+description = "OlympicBench: 3D full-body humanoid physics benchmark for coding agents (MuJoCo + Unitree G1)"
+readme = "docs/pypi.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [
+    { name = "OlympicBench contributors" },
+]
+keywords = [
+    "benchmark",
+    "coding-agents",
+    "humanoid",
+    "robotics",
+    "mujoco",
+    "unitree-g1",
+    "physics-simulation",
+    "harbor",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "mujoco>=3.2.0",
+    "numpy>=1.26.0",
+    "scipy>=1.12.0",
+    "pyyaml>=6.0",
+    "imageio[ffmpeg]>=2.34.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+olympics = "olympics.cli:main"
+
+[project.urls]
+Homepage = "https://olympicbench.com"
+Repository = "https://github.com/reacher-z/OlympicBench"
+Documentation = "https://github.com/reacher-z/OlympicBench/tree/main/docs"
+Issues = "https://github.com/reacher-z/OlympicBench/issues"
+"Replay Viewer" = "https://olympicbench.com/watch/"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/assets/menagerie/unitree_g1", "/LICENSE", "/README.md", "/docs/pypi.md", "/pyproject.toml"]
+exclude = ["*.png", "/.gitignore"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/olympics"]
+exclude = ["*.png"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"assets/menagerie/unitree_g1" = "olympics/assets/menagerie/unitree_g1"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

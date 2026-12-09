@@ -1,0 +1,90 @@
+name: Publish to PyPI
+
+# Publishes `olympicbench` to PyPI via Trusted Publishing (OIDC; no stored API token).
+# Triggered by pushing a `v*` tag, publishing a GitHub release, or manual workflow_dispatch
+# (set `dry_run: true` to build and smoke-test without uploading).
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build and smoke-test distributions without uploading to PyPI"
+        required: false
+        type: boolean
+        default: false
+  push:
+    tags:
+      - "v*"
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and verify distributions
+    if: >-
+      github.event_name == 'release' ||
+      startsWith(github.ref, 'refs/tags/v') ||
+      github.ref == 'refs/heads/main' ||
+      (github.event_name == 'workflow_dispatch' && inputs.dry_run == true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify tag matches pyproject.toml version
+        if: github.event_name == 'release' || startsWith(github.ref, 'refs/tags/v')
+        env:
+          TAG: ${{ github.event_name == 'release' && github.event.release.tag_name || github.ref_name }}
+        run: |
+          python - << "PY"
+          import os, tomllib
+
+          raw_tag = os.environ["TAG"]
+          assert raw_tag.startswith("v"), f"Tag {raw_tag!r} must start with 'v'"
+          tag = raw_tag.removeprefix("v")
+          with open("pyproject.toml", "rb") as f:
+              version = tomllib.load(f)["project"]["version"]
+          assert tag == version, f"Tag {raw_tag} does not match pyproject.toml version {version}"
+          print(f"Verified tag {raw_tag} == pyproject.toml version {version}")
+          PY
+      - name: Install build tooling
+        run: python -m pip install --upgrade build twine
+      - name: Build sdist and wheel
+        run: python -m build && python -m twine check --strict dist/*
+      - name: Smoke test installed wheel
+        run: |
+          python -m venv /tmp/smoke-venv
+          /tmp/smoke-venv/bin/pip install dist/*.whl
+          cd /tmp
+          /tmp/smoke-venv/bin/olympics --version
+          /tmp/smoke-venv/bin/olympics list
+          /tmp/smoke-venv/bin/olympics verify --event long_jump
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributions
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    name: Upload to PyPI
+    needs: build
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run != true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/project/olympicbench/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: distributions
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1

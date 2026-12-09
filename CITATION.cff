@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use OlympicBench in your research, please cite it as below."
+type: software
+title: "OlympicBench: Can Agents Win Olympic Events?"
+abstract: >-
+  OlympicBench is a 3D full-body humanoid physics benchmark for coding agents.
+  The agent writes a Python controller that makes a simulated Unitree G1 humanoid
+  (MuJoCo, 43 DoF) compete in 19 Olympic events. Each event ships as a Harbor task,
+  and scores are calibrated against certified human Olympic and World Records.
+authors:
+  - name: "OlympicBench contributors"
+version: 1.3.0
+date-released: 2026-12-08
+license: Apache-2.0
+url: "https://olympicbench.com"
+repository-code: "https://github.com/reacher-z/OlympicBench"
+keywords:
+  - benchmark
+  - coding agents
+  - humanoid robotics
+  - MuJoCo
+  - Unitree G1
+  - physics simulation
+  - Harbor
+preferred-citation:
+  type: generic
+  title: "OlympicBench: Can Agents Win Olympic Events?"
+  authors:
+    - name: "OlympicBench contributors"
+  year: 2026
+  url: "https://github.com/reacher-z/OlympicBench"

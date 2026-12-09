@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://olympicbench.com/docs/
+    about: Getting started, writing a policy, scoring, Harbor packages and replays.
+  - name: Leaderboard
+    url: https://olympicbench.com/leaderboard/
+    about: Current scores for every entrant and event.

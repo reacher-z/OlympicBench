@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in the benchmark, the verifier or the replay viewer does not work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Command or URL
+      description: The exact command (for example `olympics eval --event long_jump ...`) or the olympicbench.com/watch link.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, MUJOCO_GL backend; for the viewer, browser and GPU.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: text

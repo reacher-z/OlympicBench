@@ -1,0 +1,247 @@
+{
+ "pelvis": {
+  "tris_before": 21216,
+  "tris_after": 5462,
+  "bytes": 44587
+ },
+ "pelvis_contour_link": {
+  "tris_before": 36102,
+  "tris_after": 7700,
+  "bytes": 60034
+ },
+ "left_hip_pitch_link": {
+  "tris_before": 3632,
+  "tris_after": 2584,
+  "bytes": 21051
+ },
+ "left_hip_roll_link": {
+  "tris_before": 3842,
+  "tris_after": 2414,
+  "bytes": 21390
+ },
+ "left_hip_yaw_link": {
+  "tris_before": 5924,
+  "tris_after": 3511,
+  "bytes": 28411
+ },
+ "left_knee_link": {
+  "tris_before": 17096,
+  "tris_after": 9720,
+  "bytes": 86176
+ },
+ "left_ankle_pitch_link": {
+  "tris_before": 1422,
+  "tris_after": 1158,
+  "bytes": 11478
+ },
+ "left_ankle_roll_link": {
+  "tris_before": 13066,
+  "tris_after": 5670,
+  "bytes": 47714
+ },
+ "right_hip_pitch_link": {
+  "tris_before": 3624,
+  "tris_after": 2568,
+  "bytes": 20945
+ },
+ "right_hip_roll_link": {
+  "tris_before": 3852,
+  "tris_after": 2376,
+  "bytes": 21072
+ },
+ "right_hip_yaw_link": {
+  "tris_before": 5924,
+  "tris_after": 3465,
+  "bytes": 27939
+ },
+ "right_knee_link": {
+  "tris_before": 17044,
+  "tris_after": 9728,
+  "bytes": 86686
+ },
+ "right_ankle_pitch_link": {
+  "tris_before": 1422,
+  "tris_after": 1156,
+  "bytes": 11518
+ },
+ "right_ankle_roll_link": {
+  "tris_before": 13074,
+  "tris_after": 5692,
+  "bytes": 47929
+ },
+ "waist_yaw_link": {
+  "tris_before": 12398,
+  "tris_after": 8610,
+  "bytes": 79664
+ },
+ "waist_roll_link": {
+  "tris_before": 1716,
+  "tris_after": 1058,
+  "bytes": 8131
+ },
+ "torso_link": {
+  "tris_before": 51410,
+  "tris_after": 28059,
+  "bytes": 232670
+ },
+ "logo_link": {
+  "tris_before": 4866,
+  "tris_after": 1029,
+  "bytes": 13622
+ },
+ "head_link": {
+  "tris_before": 18654,
+  "tris_after": 8788,
+  "bytes": 63770
+ },
+ "left_shoulder_pitch_link": {
+  "tris_before": 3534,
+  "tris_after": 1806,
+  "bytes": 13757
+ },
+ "left_shoulder_roll_link": {
+  "tris_before": 8004,
+  "tris_after": 4528,
+  "bytes": 37125
+ },
+ "left_shoulder_yaw_link": {
+  "tris_before": 4982,
+  "tris_after": 3202,
+  "bytes": 25536
+ },
+ "left_elbow_link": {
+  "tris_before": 1774,
+  "tris_after": 1276,
+  "bytes": 12437
+ },
+ "left_wrist_roll_link": {
+  "tris_before": 7122,
+  "tris_after": 1874,
+  "bytes": 16843
+ },
+ "left_wrist_pitch_link": {
+  "tris_before": 1718,
+  "tris_after": 672,
+  "bytes": 7301
+ },
+ "left_wrist_yaw_link": {
+  "tris_before": 6372,
+  "tris_after": 2196,
+  "bytes": 19454
+ },
+ "left_hand_palm_link": {
+  "tris_before": 42802,
+  "tris_after": 3480,
+  "bytes": 27684
+ },
+ "left_hand_thumb_0_link": {
+  "tris_before": 176,
+  "tris_after": 46,
+  "bytes": 547
+ },
+ "left_hand_thumb_1_link": {
+  "tris_before": 9518,
+  "tris_after": 1008,
+  "bytes": 2249
+ },
+ "left_hand_thumb_2_link": {
+  "tris_before": 30434,
+  "tris_after": 2876,
+  "bytes": 10172
+ },
+ "left_hand_middle_0_link": {
+  "tris_before": 9518,
+  "tris_after": 1014,
+  "bytes": 3366
+ },
+ "left_hand_middle_1_link": {
+  "tris_before": 30434,
+  "tris_after": 2886,
+  "bytes": 15325
+ },
+ "left_hand_index_0_link": {
+  "tris_before": 9518,
+  "tris_after": 1014,
+  "bytes": 3366
+ },
+ "left_hand_index_1_link": {
+  "tris_before": 30434,
+  "tris_after": 2886,
+  "bytes": 15325
+ },
+ "right_shoulder_pitch_link": {
+  "tris_before": 3534,
+  "tris_after": 1822,
+  "bytes": 13917
+ },
+ "right_shoulder_roll_link": {
+  "tris_before": 8036,
+  "tris_after": 4556,
+  "bytes": 37264
+ },
+ "right_shoulder_yaw_link": {
+  "tris_before": 4998,
+  "tris_after": 3158,
+  "bytes": 25290
+ },
+ "right_elbow_link": {
+  "tris_before": 1774,
+  "tris_after": 1290,
+  "bytes": 12586
+ },
+ "right_wrist_roll_link": {
+  "tris_before": 7120,
+  "tris_after": 1872,
+  "bytes": 16789
+ },
+ "right_wrist_pitch_link": {
+  "tris_before": 1590,
+  "tris_after": 674,
+  "bytes": 7214
+ },
+ "right_wrist_yaw_link": {
+  "tris_before": 6828,
+  "tris_after": 2244,
+  "bytes": 19722
+ },
+ "right_hand_palm_link": {
+  "tris_before": 42802,
+  "tris_after": 3472,
+  "bytes": 27556
+ },
+ "right_hand_thumb_0_link": {
+  "tris_before": 176,
+  "tris_after": 44,
+  "bytes": 520
+ },
+ "right_hand_thumb_1_link": {
+  "tris_before": 9518,
+  "tris_after": 982,
+  "bytes": 6405
+ },
+ "right_hand_thumb_2_link": {
+  "tris_before": 30434,
+  "tris_after": 2920,
+  "bytes": 30917
+ },
+ "right_hand_middle_0_link": {
+  "tris_before": 9518,
+  "tris_after": 1008,
+  "bytes": 2249
+ },
+ "right_hand_middle_1_link": {
+  "tris_before": 30434,
+  "tris_after": 2876,
+  "bytes": 10172
+ },
+ "right_hand_index_0_link": {
+  "tris_before": 9518,
+  "tris_after": 1008,
+  "bytes": 2249
+ },
+ "right_hand_index_1_link": {
+  "tris_before": 30434,
+  "tris_after": 2876,
+  "bytes": 10172
+ }
+}

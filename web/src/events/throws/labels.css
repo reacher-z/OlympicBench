@@ -1,0 +1,101 @@
+/* Throws: AR mark labels, composited over the frame inside the broadcast graphics layer (no
+   depth of field, bloom or grade on them). Sizes come from --h (label height, px). */
+.thr-layer { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.thr-lab, .thr-stem { position: absolute; left: 0; top: 0; will-change: transform; visibility: hidden; opacity: 0; }
+.thr-lab.thr-on, .thr-stem.thr-on { visibility: visible; opacity: 1; }
+.thr-lab {
+  --h: 80px;
+  display: grid;
+  grid-template-rows: 38% 1fr;
+  height: var(--h);
+  font-family: var(--ob-display);
+  color: var(--ob-text, #f5f7fc);
+  background: linear-gradient(180deg, #121826 0%, #0b0f17 100%);
+  box-shadow:
+    inset 0 0 0 2px color-mix(in srgb, var(--team) 85%, transparent),
+    0 calc(var(--h) * 0.06) calc(var(--h) * 0.22) rgba(0, 0, 0, 0.55);
+  border-left: calc(var(--h) * 0.09) solid var(--team);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.thr-lab-head {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--h) * 0.1);
+  padding: 0 calc(var(--h) * 0.14) 0 calc(var(--h) * 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  border-bottom: 2px solid color-mix(in srgb, var(--team) 80%, transparent);
+}
+.thr-lab-lane {
+  display: grid;
+  place-items: center;
+  min-width: calc(var(--h) * 0.3);
+  height: calc(var(--h) * 0.26);
+  padding: 0 calc(var(--h) * 0.05);
+  font-weight: 800;
+  font-size: calc(var(--h) * 0.24);
+  color: #0b0f17;
+  background: #f2f5fb;
+}
+.thr-lab-name {
+  font-weight: 700;
+  font-size: calc(var(--h) * 0.25);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.thr-lab-body {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--h) * 0.12);
+  padding: 0 calc(var(--h) * 0.12) 0 calc(var(--h) * 0.12);
+}
+.thr-lab-val { font-weight: 800; font-size: calc(var(--h) * 0.5); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
+.thr-lab-val small { margin-left: calc(var(--h) * 0.05); font-weight: 600; font-size: calc(var(--h) * 0.24); color: var(--ob-dim, #a6b1c6); }
+.thr-lab-sub { font-family: var(--ob-sans); font-weight: 700; font-size: calc(var(--h) * 0.19); letter-spacing: 0.12em; text-transform: uppercase; color: #ffb3ab; }
+.thr-lab-rank {
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  width: calc(var(--h) * 0.4);
+  height: calc(var(--h) * 0.4);
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: calc(var(--h) * 0.26);
+  color: #121620;
+  background: var(--medal, #c9d1db);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35);
+}
+.thr-lab-rank[data-rank='1'] { --medal: var(--ob-gold-grad, #f4c542); }
+.thr-lab-rank[data-rank='2'] { --medal: linear-gradient(135deg, #f2f5f9, #b8c1cc); }
+.thr-lab-rank[data-rank='3'] { --medal: linear-gradient(135deg, #f0b27a, #b8743c); }
+.thr-lab-rank:empty { display: none; }
+.thr-lab--foul { --team: var(--ob-red, #ff4a4a); }
+.thr-lab--foul .thr-lab-val { color: var(--ob-red, #ff4a4a); letter-spacing: 0.06em; }
+.thr-lab--foul .thr-lab-body { flex-direction: row; }
+/* chip: a lane not featured (lane + value) */
+.thr-lab--chip { grid-template-rows: 1fr; }
+.thr-lab--chip .thr-lab-head { display: none; }
+.thr-lab--chip .thr-lab-body { gap: calc(var(--h) * 0.16); padding-left: calc(var(--h) * 0.1); }
+.thr-lab--chip .thr-lab-val { font-size: calc(var(--h) * 0.56); }
+.thr-lab--chip .thr-lab-sub, .thr-lab--chip .thr-lab-rank { display: none; }
+.thr-lab-chiplane { display: none; }
+.thr-lab--chip .thr-lab-chiplane {
+  display: grid;
+  place-items: center;
+  min-width: calc(var(--h) * 0.56);
+  height: calc(var(--h) * 0.62);
+  font-weight: 800;
+  font-size: calc(var(--h) * 0.46);
+  color: #0b0f17;
+  background: #f2f5fb;
+}
+.thr-stem {
+  width: 2px;
+  height: 1px;
+  margin-left: -1px;
+  transform-origin: 50% 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.35));
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.6);
+}
